@@ -159,10 +159,10 @@
   textarea { resize: vertical; min-height: 80px; }
 
   .row { display: flex; gap: 12px; }
-  .row > div { flex: 1; }
+  .row > div { flex: 1; min-width: 0; }
 
   .num-input { display: flex; align-items: center; gap: 6px; }
-  .num-input input { text-align: center; flex: 1; -moz-appearance: textfield; }
+  .num-input input { text-align: center; flex: 1; min-width: 0; -moz-appearance: textfield; }
   .num-input input::-webkit-outer-spin-button,
   .num-input input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
   .num-btn {
@@ -279,23 +279,25 @@
     <label>Description</label>
     <textarea id="d-desc" placeholder="Description"></textarea>
   </div>
-  <div>
-    <label>Chapter</label>
-    <div class="num-input">
-      <button class="num-btn" onclick="stepChapter(-1)">−</button>
-      <input id="d-chapter" type="number" min="0" step="1" placeholder="0" inputmode="numeric">
-      <button class="num-btn" onclick="stepChapter(1)">+</button>
+  <div class="row">
+    <div>
+      <label>Status</label>
+      <select id="d-status">
+        <option value="reading">Reading</option>
+        <option value="completed">Completed</option>
+        <option value="on_hold">On hold</option>
+        <option value="dropped">Dropped</option>
+        <option value="plan_to_read" selected>Plan to read</option>
+      </select>
     </div>
-  </div>
-  <div>
-    <label>Status</label>
-    <select id="d-status">
-      <option value="reading">Reading</option>
-      <option value="completed">Completed</option>
-      <option value="on_hold">On hold</option>
-      <option value="dropped">Dropped</option>
-      <option value="plan_to_read" selected>Plan to read</option>
-    </select>
+    <div>
+      <label>Chapter</label>
+      <div class="num-input">
+        <button class="num-btn" onclick="stepChapter(-1)">−</button>
+        <input id="d-chapter" type="number" min="0" step="1" placeholder="0" inputmode="numeric">
+        <button class="num-btn" onclick="stepChapter(1)">+</button>
+      </div>
+    </div>
   </div>
   <div>
     <label>Score</label>
