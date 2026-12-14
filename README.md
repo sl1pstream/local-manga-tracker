@@ -11,8 +11,8 @@ Based on [local-tv-show-tracker](https://github.com/sl1pstream/local-tv-show-tra
 
 ## Screenshots
 ### Python GUI
-<img width="400" height="287" alt="image" src="https://github.com/user-attachments/assets/6939e628-6709-4658-b680-4f06cd421e40" />
-<img width="400" height="285" alt="image" src="https://github.com/user-attachments/assets/469c06c0-8455-4121-a140-613568c0dcfa" />
+<img width="400" height="285" alt="image" src="https://github.com/user-attachments/assets/cfb60012-1fd1-4642-a70a-827813eb37df" />
+<img width="400" height="286" alt="image" src="https://github.com/user-attachments/assets/e97ad808-7cf4-4bbb-8629-567f4abb46c4" />
 
 ### PWA
 <img width="1877" height="875" alt="image" src="https://github.com/user-attachments/assets/c9b1a56c-9e67-47c3-bc2e-c7ed25148bca" />
