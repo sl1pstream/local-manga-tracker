@@ -15,8 +15,8 @@ Based on [local-tv-show-tracker](https://github.com/sl1pstream/local-tv-show-tra
 <img width="400" height="285" alt="image" src="https://github.com/user-attachments/assets/469c06c0-8455-4121-a140-613568c0dcfa" />
 
 ### PWA
-<img width="1868" height="871" alt="image" src="https://github.com/user-attachments/assets/df93d32c-d720-4fb3-be8e-efb0fa63428f" />
-<img width="1874" height="844" alt="image" src="https://github.com/user-attachments/assets/b796bb69-2ce5-4750-bc88-5fb31ba9507f" />
+<img width="1877" height="875" alt="image" src="https://github.com/user-attachments/assets/c9b1a56c-9e67-47c3-bc2e-c7ed25148bca" />
+<img width="1873" height="736" alt="image" src="https://github.com/user-attachments/assets/3dd3abe0-3009-4003-af51-c7fbeeec4a77" />
 
 ## Usage
 1. Clone/download this repo
