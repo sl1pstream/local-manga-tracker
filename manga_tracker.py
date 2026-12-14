@@ -727,10 +727,10 @@ class MangaTracker:
         status_filter_frame = tk.Frame(self.master, bg=self.bg_color)
         status_filter_frame.grid(row=1, column=0, columnspan=3, sticky="w", padx=10, pady=(0, 4))
         ttk.Label(status_filter_frame, text="Status:").pack(side=tk.LEFT, padx=(0, 6))
-        self.status_filter_var = tk.StringVar(value="All statuses")
+        self.status_filter_var = tk.StringVar(value="All")
         self.status_filter = ttk.Combobox(
             status_filter_frame,
-            values=("All statuses",) + tuple(label for _, label in STATUSES),
+            values=("All",) + tuple(label for _, label in STATUSES),
             state="readonly",
             width=20,
             textvariable=self.status_filter_var,
